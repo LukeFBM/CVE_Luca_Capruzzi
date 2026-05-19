@@ -12,7 +12,7 @@ A Next.js application that displays CVE (Common Vulnerabilities and Exposures) d
 ### Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/LukeFBM/CVE_Luca_Capruzzi.git
 cd CVE_Luca_Capruzzi
 npm install
 ```
